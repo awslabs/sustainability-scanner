@@ -1,6 +1,25 @@
 # Sustainability Scanner (SusScanner)
 
-<a href="https://github.com/marketplace/actions/aws-sustainability-scanner-github-action"><img src="https://img.shields.io/badge/GitHub%20Action-green?style=social&logo=github" /></a>
+## ⚠️ This project is being archived
+
+As of **December 22, 2026**, this repository is archived and **no longer maintained**. It is read-only: no new features, bug fixes, rule updates or security patches will be released, and issues and pull requests will not be reviewed.
+
+**What this means for you**
+
+* The existing code stays available under the MIT-0 License. You may keep using it, or fork it and maintain your own copy.
+* The rules in `susscanner/rules` reflect the AWS Well-Architected Sustainability Pillar guidance at the time of the last release and will not be updated as that guidance changes.
+* Scan results should not be treated as current AWS sustainability guidance. For current guidance, see the [Sustainability section of the AWS Well-Architected Framework](https://docs.aws.amazon.com/wellarchitected/latest/framework/sustainability.html).
+* The [GitHub Action](https://github.com/marketplace/actions/aws-sustainability-scanner-github-action) that wraps this tool is affected too. Pin a version if you keep using it, and expect no further updates.
+
+**Related AWS resources**
+
+* **Guidance:** [Sustainability section of the AWS Well-Architected Framework](https://docs.aws.amazon.com/wellarchitected/latest/framework/sustainability.html).
+* **Measuring emissions:** the [AWS Sustainability console](https://docs.aws.amazon.com/sustainability/latest/userguide/what-is-sustainability.html) and the [carbon emissions data export](https://docs.aws.amazon.com/cur/latest/userguide/table-dictionary-carbon-emissions.html) in AWS Data Exports.
+
+**Security issues**
+Security issues will not be fixed in this repository. If you believe you have found one, report it as described in [CONTRIBUTING](CONTRIBUTING.md#security-issue-notifications).
+
+-------
 
 **Validate AWS CloudFormation templates against AWS Well-Architected Sustainability Pillar best practices.**
 
